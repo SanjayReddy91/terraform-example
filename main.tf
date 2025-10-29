@@ -2,6 +2,7 @@ resource "oci_core_vcn" "main_vcn" {
   compartment_id = var.compartment_ocid
   cidr_block     = var.vcn_cidr_block
   display_name   = var.vcn_display_name
+  # This is from dev branch.
 }
 
 resource "oci_core_subnet" "main_subnet" {
